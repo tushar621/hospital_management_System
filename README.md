@@ -150,7 +150,8 @@ Adjust the field names to match your `AppointmentRequest` class.
 <img width="1680" alt="Patient API" src="https://github.com/user-attachments/assets/050acd81-9cc0-4011-adca-640e7c7109e0" />
 
 ### Error handling (409 Conflict)
-<img width="1680" alt="409 Conflict error handling" src="https://github.com/user-attachments/assets/52822303-af0e-4359-9a8b-96c5d9e72a5a" />
+<img width="1680" height="1050" alt="Screenshot 2026-12-05 at 20 36 51" src="https://github.com/user-attachments/assets/6cae3b8d-f45c-493d-9084-f8136c2bcace" />
+
 
 ### Postman testing
 <img width="1680" alt="Postman API testing" src="https://github.com/user-attachments/assets/a8eaac9e-c94a-4264-8921-32baef14bc9d" />
